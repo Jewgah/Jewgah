@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 381.68 364.93">
+  <defs>
+    <linearGradient id="g" x1="101.67" y1="193.49" x2="263.73" y2="114.35" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".16" stop-color="#ffe7e2"/>
+      <stop offset=".5" stop-color="#ffad9a"/>
+      <stop offset=".8" stop-color="#ff7555"/>
+    </linearGradient>
+  </defs>
+  <rect fill="#090b18" x="46.07" y="37.69" width="289.54" height="289.54" rx="21.85" ry="21.85" transform="translate(8.37 373.3) rotate(-90)"/>
+  <path fill="url(#g)" d="M241.63,158.18c2.19,0,4.27.49,5.01,1.27,5.67,5.97-10.62,57.27-58.17,52.68-14.21-1.37-27.5,4.39-34.04,17.18l-13.29,25.99c-9.01,17.61-24.73,33.71-45.65,34.57-3.13.13-5.67-2.77-5.67-6.06l.19-126.56v-8.71c-.04-36.78,29.22-72.7,67.42-72.87l130.29-.6c13.77-.06-7.76,58.42-53.81,58.67l-65.65.35c-12.86.07-22.82,9.83-26.26,21.6-2.06,7.06-1.51,13.8-1.51,22.87,7.22-11.86,20.43-20.29,35.99-20.31l65.13-.06Z"/>
+</svg>
