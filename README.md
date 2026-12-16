@@ -16,6 +16,11 @@ which is where security and trust stopped being buzzwords for me.<br/>
 🏢 Today: <b>Full-Stack Engineer @ JD Solutions</b>, plus my own studio and products below.
 </p>
 
+<p align="center">
+🎯 <b>Blind Checks</b>, how I measure my AI agents: <b>1,800+</b> tasks shipped across 50+ repos, <b>4,300+</b> acceptance checks,<br/>
+<b>85%</b> pass first time, <b>246</b> failed builds caught before shipping.
+</p>
+
 ---
 
 ## 🏗️ Companies
